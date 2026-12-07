@@ -19,4 +19,6 @@ public interface ICuentaFidelizacionRepositorio
     List<CuentaFidelizacion> findByNivel(NivelFidelizacion nivel);
 
     List<CuentaFidelizacion> findByPuntosAcumuladosGreaterThanEqual(Integer puntos);
+
+    boolean existsByIdUsuario(UUID idUsuario);
 }
